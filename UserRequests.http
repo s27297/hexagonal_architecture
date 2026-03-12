@@ -1,0 +1,106 @@
+GET http://localhost:8082/users
+###
+GET http://localhost:8080/users/logins?page=2&size=2
+###
+GET http://localhost:8080/users/prefix/full?prefix=vred
+###
+GET http://localhost:8080/users/693030b0caf209707ef16e8e
+###
+
+POST http://localhost:8082/users
+Content-Type: application/json
+
+{
+  "name": "qwesds",
+  "surname": "qwer",
+  "email": "qwer@qwer.qwer",
+  "login": "qwer",
+  "numerTelefonu": "1234567",
+  "dateOfBirth": "2010-07-10",
+  "type": "Zuch"
+}
+
+###
+
+GET http://localhost:8080/users/6926e27840c20a36177a043f
+
+<> 2025-11-26T112932.200.json
+
+###
+
+PUT http://localhost:8080/users/693030b0caf209707ef16e8e
+Content-Type: application/json
+
+{
+  "name": "qwer",
+  "surname": "qwevdasvdasvdhasvdkmasvdasvdjkasvdjmvr",
+  "email": "qwer@qwer.qwer",
+  "login": "vredmilleb",
+  "numerTelefonu": "1234567",
+  "dateOfBirth": "2010-07-10",
+  "type": "Zuch"
+}
+
+###
+
+DELETE http://localhost:8080/users/6925f1c27837467705413071
+Content-Type: application/json
+
+<> 2025-11-26T113513.404.txt
+
+
+###
+POST http://localhost:8080/users/sprawnosc/6926e27840c20a36177a043f
+Content-Type: application/json
+
+{
+  "source_id":12,
+  "sprawnosc_name": "qwer",
+  "sprawnosc_type": "bajkowe"
+}
+###
+PUT  http://localhost:8080/users/sprawnosc/6926e27840c20a36177a043f
+Content-Type: application/json
+
+{
+  "source_id":12,
+  "sprawnosc_name": "qwerxdfcvghbnjm",
+  "sprawnosc_type": "bajkowxcvgbhnjmke"
+}
+
+###
+DELETE http://localhost:8080/users/sprawnosc?id=6926e27840c20a36177a043f&source_id=1
+
+<> 2025-11-26T112851-1.200.txt
+<> 2025-11-26T112848.200.txt
+
+###
+
+POST http://localhost:8080/users/payment/6926e27840c20a36177a043f
+Content-Type: application/json
+
+{
+  "source_id":20,
+  "nazwa": "qwer",
+  "date": "2025-11-26",
+  "quantity": 23000
+}
+
+###
+
+PUT http://localhost:8080/users/payment/6926e27840c20a36177a043f
+Content-Type: application/json
+
+{
+  "source_id":20,
+  "nazwa": "qwerasdasda",
+  "date": "2025-11-26",
+  "quantity": 23000
+}
+
+
+###
+DELETE http://localhost:8080/users/payment?id=6926e27840c20a36177a043f&source_id=null
+
+
+

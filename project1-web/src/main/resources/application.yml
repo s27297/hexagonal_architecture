@@ -1,0 +1,9 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://admin:haslo123@localhost:27017/test?authSource=admin
+server:
+  port: 8080
+springdoc:
+  api-docs.enabled: true
+  swagger-ui.enabled: true
